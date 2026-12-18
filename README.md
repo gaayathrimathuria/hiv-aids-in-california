@@ -62,7 +62,12 @@ notebooks/exploration/
 
 ## Team
 
-<!-- TODO: names and roles -->
+| | Contributions |
+|---|---|
+| **Gaayathri Mathuria** | Turned the team's exploratory analysis into the dashboard and built its first version, including the incidence-by-race chart, race icon array, and gender and transmission death-rate panels. Redesigned the incidence/prevalence and age charts as interactive Plotly visuals, and led the color scheme and visual design. |
+| **Katya Pribram** | Created the original age stacked area chart, the *Disparity in Death Risk* panel, the research-question cards, and the transmission donut chart, and refined the dashboard's formatting. |
+| **Leah Ye** | Created the original incidence and prevalence chart, the research-question cards, and the transmission donut chart, and refined the dashboard's formatting. |
+| **Linda Le** | Designed the project infographic. |
 
 Built for Project 2 of DS 2023 at the University of Virginia.
 
