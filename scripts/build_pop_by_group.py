@@ -1,17 +1,16 @@
 """One-time script: shrink the 117 MB California population file into pop_by_group.csv.
 
-The notebook only needs population totals per Year/Category/Group, so this does the heavy
-work once and saves the small result. Run it again only if the raw population file changes:
+The dashboard only needs population totals per Year/Category/Group, so this does the heavy
+work once and saves the small result to data/pop_by_group.csv. Run it again only if the raw
+population file changes:
 
-    python build_pop_by_group.py
-
-Then upload pop_by_group.csv to Box (or keep it in the repo) and load it in Project2.ipynb.
+    python scripts/build_pop_by_group.py
 """
 import os
 import pandas as pd
 
 POP_DATA_URL = 'https://virginia.box.com/shared/static/k8m08mo65opxkqtzr4cy3btbyk8dkvmt.csv'
-OUTPUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'pop_by_group.csv')
+OUTPUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data', 'pop_by_group.csv')
 
 # reading only the needed columns, and storing repeated text as categories, keeps memory low
 pop = pd.read_csv(POP_DATA_URL,
