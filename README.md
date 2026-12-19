@@ -6,7 +6,9 @@
 
 **[▶ Launch the live dashboard](https://mybinder.org/v2/gh/gaayathrimathuria/hiv-aids-in-california/HEAD?urlpath=voila/render/dashboard.ipynb)**. Binder builds the environment on demand, so the first launch can take a few minutes.
 
-<!-- TODO: add a screenshot or GIF of the dashboard, e.g. ![Dashboard preview](assets/dashboard.png) -->
+## A quick snapshot of charts
+
+![Race breakdown of diagnoses](screenshot.png)
 
 ## Key findings
 
@@ -27,9 +29,15 @@
 
 Every panel is interactive (dropdowns, toggles, and hover detail), and the COVID-19 period is highlighted throughout.
 
-## Built with
+## Tools
 
-**Python** · **pandas** for cleaning, joining, and rate calculations · **Plotly** for charts · **ipywidgets** for interactivity · **Voilà** to serve the notebook as a web app · **Binder** for free hosting
+**Python, Jupyter Notebook**
+
+**pandas** for cleaning, joining, and rate calculations 
+**plotly** for charts 
+**ipywidgets** for interactivity 
+**Voilà** to serve the notebook as a web app 
+**Binder** for free hosting
 
 ## Data
 
