@@ -8,7 +8,7 @@
 
 ## A quick snapshot of charts
 
-![Race breakdown of diagnoses](screenshot.png)
+![Race breakdown of diagnoses](assets/screenshot.png)
 
 ## Key findings
 
