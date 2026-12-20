@@ -10,6 +10,10 @@
 
 ![Race breakdown of diagnoses](assets/screenshot.png)
 
+## Linda's infographic
+
+![Infographic displaying key takeaways from dashboard](assets/infographic.png)
+
 ## Key findings
 
 - **More Californians are living with HIV every year.** The number grew from about 115,600 in 2010 to 143,300 in 2023, even though new diagnoses fell over the same period (5,358 in 2010 vs. 4,948 in 2023).
